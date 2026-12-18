@@ -4,8 +4,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "At 6:44 I folded my canopy and resigned: "
-    "the rain soaked your socks without opening once."
+    "You lost coat-check ticket 47, claimed a mop for the rain, and left "
+    "me dripping in the stand, so I stayed till last call and went home "
+    "with the bartender."
 )
 
 
